@@ -1,0 +1,39 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.rsuser
+
+# Visual Studio workspace
+.vs/
+.vscode/
+
+# Rider
+.idea/
+
+# Dotnet tools
+/.config/dotnet-tools.json
+
+# Logs
+*.log
+
+# Packages
+packages/
+*.nupkg
+*.snupkg
+
+# Publish
+**/publish/
+**/app.publish/
+
+# ASP.NET Core
+appsettings.Development.json
+
+# OS files
+.DS_Store
+Thumbs.db
